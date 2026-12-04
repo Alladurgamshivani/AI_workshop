@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+data/*.csv
+artifacts/*
+!artifacts/.gitkeep
+mlruns/
+*.db
